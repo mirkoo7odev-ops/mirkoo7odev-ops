@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061b14,50:075c43,100:10b981&height=170&section=header&text=MIRJALOL&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65" width="100%"/>
 
 Full Stack Developer · Uzbekistan
 
