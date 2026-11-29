@@ -1,64 +1,96 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=50&lines=Full+Stack+Developer+%F0%9F%9A%80;Python+%2B+Node.js+%F0%9F%90%8D;Learning+Frontend+%F0%9F%8E%A8;Ubuntu+%F0%9F%90%A7+%7C+VS+Code" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Full_Stack-Developer-1f6feb?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020b08,50:064e3b,100:10b981&height=190&section=header&text=Mirjalol&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60" width="100%"/>
+
+# Mirjalol
+
+### Full Stack Developer
+
+Building. Innovating. Growing.
+
+[![GitHub](https://img.shields.io/badge/GitHub-101813?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirkoo7odev-ops)
+[![Telegram](https://img.shields.io/badge/Telegram-101813?style=for-the-badge&logo=telegram&logoColor=10B981)](https://t.me/mirkoo7odev_ops)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-```js
-const mirjalol = {
-  role: "Full Stack Developer 🚀",
-  backend: ["Python", "Node.js"],
-  learning: ["Frontend", "Terminal & Linux"],
-  os: "Ubuntu 🐧",
-  editor: "VS Code",
-  status: "Learning something new every day 🔥"
-};
-```
+I'm Mirjalol, a Full Stack Developer interested in building modern and scalable web applications.
+
+- 💻 Focused on frontend and backend development.
+- 🌱 Constantly learning and exploring new technologies.
+- ⚙️ Interested in clean code and software architecture.
+- 🚀 Passionate about building useful digital products.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,php,java,cpp,bash,react,tailwind,sass,bootstrap,vite,figma,nodejs,express,flask,fastapi,mongodb,postgres,mysql,redis,git,github,docker,linux,ubuntu,vscode,postman&perline=15&theme=dark" />
-</p>
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-10B981?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-10B981?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-10B981?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-10B981?style=flat-square&logo=react&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-10B981?style=flat-square&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-10B981?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-10B981?style=flat-square&logo=php&logoColor=white)
+
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-10B981?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-10B981?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-10B981?style=flat-square&logo=postgresql&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-10B981?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-10B981?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-10B981?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mirkoo7odev-ops&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirkoo7odev-ops&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mirkoo7odev-ops&theme=tokyonight&hide_border=true&background=0d1117" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mirkoo7odev-ops&show_icons=true&hide_border=true&bg_color=020b08&title_color=10b981&icon_color=10b981&text_color=e5e7eb&include_all_commits=true"/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mirkoo7odev-ops&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirkoo7odev-ops&layout=compact&hide_border=true&bg_color=020b08&title_color=10b981&text_color=e5e7eb"/>
+
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mirkoo7odev-ops&hide_border=true&background=020b08&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=e5e7eb&dates=9ca3af&currStreakNum=ffffff&sideNums=ffffff"/>
+
+</div>
 
 ---
 
+## 🌐 Connect With Me
 
-## 📫 Contact
+<div align="center">
 
-<p align="center">
-  <a href="https://t.me/mirkoo7odev_ops"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/![Uploading image.png…]()
-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:EMAIL"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-101813?style=for-the-badge&logo=github&logoColor=10B981)](https://github.com/mirkoo7odev-ops)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:8957e5,50:1f6feb,100:0d1117" />
+[![Telegram](https://img.shields.io/badge/Telegram-101813?style=for-the-badge&logo=telegram&logoColor=10B981)](https://t.me/mirkoo7odev_ops)
+
+</div>
+
+---
+
+<div align="center">
+
+### Build. Innovate. Grow.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020b08,50:064e3b,100:10b981&height=100&section=footer" width="100%"/>
+
+</div>
